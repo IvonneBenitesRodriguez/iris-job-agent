@@ -14,7 +14,6 @@ Responsibilities:
 * Collaborate effectively and work well with other teachers and school staff members
 * Adhere to all health and safety policies and procedures while supervising the children at all times
 
-
 Teacher Qualifications:
 
 * Must be 18 years or older
