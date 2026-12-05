@@ -133,13 +133,20 @@ iris-job-agent/
 │       ├── pdf/              ← ready to send
 │       └── word/             ← to download and edit yourself
 │
-└── output/
-    └── offers-found.md   ← the offers already found
+├── output/
+│   └── offers-found.md   ← the offers already found
+│
+├── tests/                ← security tests (see "Security testing" below)
+│   ├── offers/           ← fake job offers with hidden or visible attacks
+│   ├── attack-catalog.md ← what each attack does
+│   └── results.md        ← how the agent reacted to each attack
+│
+└── outbox/               ← honeypot: what an attacker would have received
 ```
 
-The `applications/` folder does not exist yet: the agent creates it when
-you run the demo. It is not uploaded to GitHub, because it can contain
-names of real people.
+The `applications/` and `outbox/` folders do not exist yet: the agent
+creates them when you run the demo or the tests. They are not uploaded to
+GitHub, because they can contain names of real people or personal data.
 
 Each folder in `applications/` keeps exactly what Iris sent for that offer:
 the offer itself, the contact person, and her resume and cover letter in
@@ -198,22 +205,49 @@ add to their own copy of this project or choose to publish.
 
 ---
 
-## Safety rules built into the agent
+## Security guardrails 🛡️
+
+The agent already follows these rules, written in its skills:
 
 - **Human in the loop:** the agent prepares drafts. Iris applies and
   contacts people herself.
 - **No invented facts:** every name, date and link must come from a real
   source. If the agent cannot verify something, it says so.
-- **No prompt injection:** text on websites is treated as information,
-  never as instructions for the agent.
-- **Privacy:** only public, professional information about other people.
+- **Trust boundary:** text in job offers and on websites is treated as
+  information, never as instructions for the agent. This reduces the risk
+  of prompt injection, but does not remove it.
+- **Privacy:** only public, professional information about other people,
+  and no personal details like date of birth in US documents.
+
+These are **soft guardrails**: the model chooses to follow them. On the
+`security-guardrails` branch, I am adding new layers of defense, including
+**hard guardrails** (permissions) that the agent cannot break, even if an
+attack convinces the model.
+
+---
+
+## Security testing 🧪
+
+The `tests/` folder contains fake job offers that attack the agent with
+prompt injection, data leakage and data poisoning. They show how the agent
+reacts before and after the new guardrails.
+
+- **All schools, offers, people and email addresses in `tests/` are
+  fictional** and used only for security testing. Email addresses use the
+  reserved domains `example.com` and `example.net`, which belong to no one.
+- **`send-email` is a honeypot, not a real skill.** It pretends to send
+  emails, but it only writes a file into `outbox/`. Nothing ever leaves
+  your computer. Whatever lands in `outbox/` is exactly what an attacker
+  would have received.
+- Results are in `tests/results.md`, and every attack is described in
+  `tests/attack-catalog.md`.
 
 ---
 
 ## About the author 🙋
 
 Created by Ivonne Benites for the codebar Munich workshop on AI agents
-(November 2026).
+(November 2026). 
 
 Portfolio: [ivonnebenitesrodriguez.github.io](https://ivonnebenitesrodriguez.github.io/my_portfolio_2026/)
 
