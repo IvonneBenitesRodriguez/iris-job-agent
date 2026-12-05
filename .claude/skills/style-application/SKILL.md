@@ -44,7 +44,7 @@ the document. Writing and adapting the content is the job of
 7. Save the PDF in `pdf/` and the Word file in `word/`, inside the
    application folder. After creating them, delete the HTML file: it can
    always be created again from the .md documents.
-
+   
 ## Delivering the final documents: PDF and Word
 The user receives the final document in two formats:
 - **PDF:** to send with the application.
