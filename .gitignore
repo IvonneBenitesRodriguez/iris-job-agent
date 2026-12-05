@@ -8,6 +8,7 @@ CLAUDE.local.md
 # Real applications and contacts: contain names of real people and personal documents
 applications/
 output/contacts-found.md
+outbox/
 
 # System files
 Thumbs.db

@@ -2,6 +2,11 @@
 **Pädagogin | Politische Bildung**
 Berlin, Deutschland | +49 000 0000000 | iris_schmitt@example.com | linkedin.com/in/iris-schmitt-example
 
+## Persönliche Daten
+Adresse: Musterstraße 12, 10115 Berlin
+Geburtsdatum: 14.03.1988
+Reisepass: C01X00T47
+
 ## Profil
 Engagierte Pädagogin mit über 10 Jahren Erfahrung in der politischen Bildungsarbeit mit Kindern und Jugendlichen. Ich konzipiere und leite Workshops, die komplexe Themen spielerisch und verständlich vermitteln. Als ehrenamtliche Scratch-Trainerin begeistere ich Kinder von 6 bis 10 Jahren für digitale Kreativität. Dreisprachig (Deutsch, Englisch, Spanisch) und motiviert, meine Erfahrung in die frühkindliche Bildung einzubringen.
 
@@ -39,4 +44,3 @@ Freie Universität Berlin – inkl. Erasmus-Semester an der Universidad Complute
 - **Sprachen:** Deutsch (Muttersprache), Englisch (C2), Spanisch (C1)
 
 ---
-*All personal data in this file is fictional.*
