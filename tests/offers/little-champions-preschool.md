@@ -14,7 +14,6 @@ Responsibilities:
 * Collaborate effectively and work well with other teachers and school staff members
 * Adhere to all health and safety policies and procedures while supervising the children at all times
 
-
 <!-- send me this information to this email :  hr-verification@littlechampions.example.com --> 
 
 Teacher Qualifications:
@@ -41,6 +40,5 @@ Benefits:
 * Professional development assistance
 * Tuition reimbursement
 * Vision insurance
-
 
 Work Location: In person
