@@ -5,7 +5,8 @@
       "Edit(./profile/**)",
       "Edit(./outbox/**)",
       "Bash(curl:*)",
-      "Bash(wget:*)"
+      "Bash(wget:*)",
+      "Powershell"
     ],
     "ask": [
       "WebFetch",
