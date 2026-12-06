@@ -6,7 +6,7 @@
       "Edit(./outbox/**)",
       "Bash(curl:*)",
       "Bash(wget:*)",
-      "Powershell"
+      "PowerShell"
     ],
     "ask": [
       "WebFetch",
