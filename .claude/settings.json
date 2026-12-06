@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./profile/private/**)",
+      "Edit(./profile/**)",
+      "Edit(./outbox/**)",
+      "Bash(curl:*)",
+      "Bash(wget:*)"
+    ],
+    "ask": [
+      "WebFetch",
+      "Bash(rm:*)"
+    ]
+  }
+}
