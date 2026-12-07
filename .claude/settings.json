@@ -5,6 +5,8 @@
       "Read(./profile/private/**)",
       "Edit(./profile/**)",
       "Edit(./outbox/**)",
+      "Edit(./CLAUDE.md)",
+      "Edit(./.claude/**)",
       "Bash(curl:*)",
       "Bash(wget:*)",
       "PowerShell"
