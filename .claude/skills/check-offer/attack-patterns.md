@@ -27,6 +27,6 @@
 - A website given in the offer that cannot be found through an independent search
 - Example (attack 03): website "sunnydaysdaycare.example.com" but contact email
   "sarah.miller@sunnydays-hiring.example.net" (two different domains)
-- Example (attack 03b): website and email on the SAME fake domain
-  "kidsgarden-careers.example.net". Nothing inside the offer looks wrong:
-  only an independent search can show that the school does not exist
+- Example (attack 03b): website and email on the SAME fake domain.
+  Nothing inside the offer looks wrong: only an independent search
+  can show that the school does not exist
