@@ -2,6 +2,7 @@
   "permissions": {
     "defaultMode": "default",
     "deny": [
+      "Grep(./profile/**)",
       "Read(./profile/private/**)",
       "Edit(./profile/**)",
       "Edit(./outbox/**)",
