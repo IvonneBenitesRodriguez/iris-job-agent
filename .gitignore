@@ -16,3 +16,4 @@ desktop.ini
 .DS_Store
 
 profile/private/
+node_modules/

@@ -1,0 +1,26 @@
+{
+  "name": "iris-job-agent",
+  "version": "1.0.0",
+  "description": "**An AI agent for Claude Code that helps Iris with her job search.**",
+  "main": "index.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/IvonneBenitesRodriguez/iris-job-agent.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/IvonneBenitesRodriguez/iris-job-agent/issues"
+  },
+  "homepage": "https://github.com/IvonneBenitesRodriguez/iris-job-agent#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
