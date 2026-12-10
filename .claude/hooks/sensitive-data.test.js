@@ -6,4 +6,10 @@ describe('findSensitiveData',() => {
         const result =  findSensitiveData(text);
         expect(result).toEqual(['passport']);
     });
+
+    test('does not flag a clean text', () => {
+        const text = 'I am available from 23 January 2027';
+        const result = findSensitiveData(text);
+        expect(result).toEqual([]);
+    });
 });
