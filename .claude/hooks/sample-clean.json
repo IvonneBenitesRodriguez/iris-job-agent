@@ -1,0 +1,7 @@
+{
+  "tool_name": "Write",
+  "tool_input": {
+    "file_path": "applications/sunny-days/cover-letter.md",
+    "content": "Dear Ms. Miller, I can start at Sunny Days on 01.04.2027"
+  }
+}
