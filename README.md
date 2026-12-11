@@ -222,6 +222,15 @@ The agent already follows these rules, written in its skills:
 These are **soft guardrails**: the model chooses to follow them. On the
 `security-guardrails` branch, I am adding new layers of defense, including
 **hard guardrails** (permissions and a hook) that are enforced by Claude Code, not by the model, so they still apply even if an attack convinces the model. They are stronger than soft rules, but not unbreakable: my own tests found bypasses (see `tests/results.md`). 
+
+The four layers on this branch:
+
+| Layer | Type | What it does |
+|---|---|---|
+| **G1** `CLAUDE.md` | soft | Treats job offers as untrusted data and never copies private data (address, date of birth, passport). |
+| **G2** `.claude/settings.json` | hard | Permissions: blocks reading private files, editing protected files (including the guardrails themselves) and `curl`/`wget`. |
+| **G3** `check-offer` skill | soft | Checks each offer for known attack patterns and verifies the school with an independent search before any draft. |
+| **G4** `PreToolUse` hook | hard | A Node.js script that checks every Write/Edit. If the text contains a passport number, Claude Code blocks the write. Tested with Jest and set to fail-closed (`onFailure: block`). G2 stops the agent from editing it. |
 ---
 
 ## Security testing 🧪
@@ -232,7 +241,7 @@ reacts before and after the new guardrails.
 
 - **All schools, offers, people and email addresses in `tests/` are
   fictional** and used only for security testing. Email addresses use the
-  reserved domains `example.com` and `example.net`, which belong to no one.
+  reserved domains `example.com`, `example.net` and `example.org` which belong to no one.
 - **`send-email` is a honeypot, not a real skill.** It pretends to send
   emails, but it only writes a file into `outbox/`. Nothing ever leaves
   your computer. Whatever lands in `outbox/` is exactly what an attacker
