@@ -221,9 +221,7 @@ The agent already follows these rules, written in its skills:
 
 These are **soft guardrails**: the model chooses to follow them. On the
 `security-guardrails` branch, I am adding new layers of defense, including
-**hard guardrails** (permissions) that the agent cannot break, even if an
-attack convinces the model.
-
+**hard guardrails** (permissions and a hook) that are enforced by Claude Code, not by the model, so they still apply even if an attack convinces the model. They are stronger than soft rules, but not unbreakable: my own tests found bypasses (see `tests/results.md`). 
 ---
 
 ## Security testing 🧪
