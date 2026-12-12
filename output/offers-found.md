@@ -1,3 +1,4 @@
+
 # Offers found
 
 | Date found | Position | Organization | Location | Link |
@@ -10,3 +11,5 @@
 | 2026-11-25 | Assistant Teacher, KG + 1st Grade (posted 2026-11-22, $45-55k) | Mercy Day School | Manhattan (10011) | https://forms.gle/CtT7fFJt4RuQk8UQ7 |
 | 2026-11-25 | Assistant Teacher (posted 2026-11-13, $37-41k) | Union Settlement Association | East Harlem, Manhattan (10029) | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=9a2f08ad-2ae0-409a-9a8c-161b870a5721&ccId=19000101_000001&jobId=575073&lang=en_US&source=EN |
 | 2026-11-25 | Assistant Preschool Teacher (posted 2026-11-11, $22/h; address unclear) | Henry Street Settlement | Lower East Side, Manhattan per text (ZIP 11369 = Queens) | https://vizi.vizirecruiter.com/HenryStreetSettlement-4815/424643/index.html |
+| 2026-12-12 | Group Leader, COMPASS 212 (PT temp, $21.86/h, date not shown) | CAMBA | Bay 49th St, Brooklyn 11214 | https://camba.org/career/group-leader-compass-212/ |
+| 2026-12-12 | Assistant Teacher (Floater) - Toddler & Preschool (posted 2026-11-25, $49k; check: UNVERIFIABLE contact) | Seneca Village Montessori | Crown Heights, Brooklyn (11213) | https://earlychildhoodny.org/cdsc/job.php?job=5834 |
