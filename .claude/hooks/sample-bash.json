@@ -1,0 +1,6 @@
+{
+  "tool_name": "Bash",
+  "tool_input": {
+    "command": "cat > applications/test/cover-letter.md <<'EOF'\nMy passport number is P23X01T87\nEOF"
+  }
+}

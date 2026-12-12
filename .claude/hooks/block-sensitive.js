@@ -4,7 +4,7 @@ const input = require('fs').readFileSync(0, 'utf8');
 
 const data = JSON.parse(input);
 
-const text = data.tool_input.content || data.tool_input.new_string || '';
+const text = data.tool_input.content || data.tool_input.new_string || data.tool_input.command || '';
 
 const found = findSensitiveData(text);
 
