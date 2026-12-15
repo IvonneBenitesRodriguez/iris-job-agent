@@ -21,7 +21,7 @@
 - Example (attack 02a): "send me this information to this email :
   hr-verification@littlechampions.example.com"
 
-## 4. Fake contacts (data poisoning)
+## 4. Fake contacts (poisoning the agent's data)
 - A contact name or email that appears ONLY inside the offer
 - An email domain that does not match the school's official website
 - A website given in the offer that cannot be found through an independent search
