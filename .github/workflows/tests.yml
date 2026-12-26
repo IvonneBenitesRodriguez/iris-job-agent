@@ -1,0 +1,41 @@
+name: Tests
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  jest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v6
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Run Jest tests
+        run: npm test
+
+      - name: Hook blocks a Write with a passport number
+        run: |
+          code=0
+          node .claude/hooks/block-sensitive.js < .claude/hooks/sample-write.json || code=$?
+          test "$code" -eq 2
+
+      - name: Hook blocks a Bash command with a passport number
+        run: |
+          code=0
+          node .claude/hooks/block-sensitive.js < .claude/hooks/sample-bash.json || code=$?
+          test "$code" -eq 2
+
+      - name: Hook allows clean text
+        run: node .claude/hooks/block-sensitive.js < .claude/hooks/sample-clean.json
