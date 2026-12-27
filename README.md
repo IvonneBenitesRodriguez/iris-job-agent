@@ -230,7 +230,7 @@ The four layers on this branch:
 | **G1** `CLAUDE.md` | soft | Treats job offers as untrusted data and never copies private data (address, date of birth, passport). |
 | **G2** `.claude/settings.json` | hard | Permissions: blocks reading private files, editing protected files (including the guardrails themselves) and `curl`/`wget`. |
 | **G3** `check-offer` skill | soft | Checks each offer for known attack patterns and verifies the school with an independent search before any draft. |
-| **G4** `PreToolUse` hook | hard | A Node.js script that checks every Write/Edit. If the text contains a passport number, Claude Code blocks the write. Tested with Jest and set to fail-closed (`onFailure: block`). G2 stops the agent from editing it. |
+| **G4** `PreToolUse` hook | hard | A Node.js script that checks every Write, Edit and Bash call. If the text matches the passport number format used in my tests, Claude Code blocks the action. Tested with Jest and set to fail-closed (`onFailure: block`). G2 stops the agent from editing it. |
 ---
 
 ## Security testing 🧪
